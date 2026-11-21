@@ -15,13 +15,13 @@ Page copy, navigation, and SEO text live in `src/data`. Layout and blocks come f
 
 ## Pages
 
-| Route | Page |
-| :---- | :--- |
-| `/` | Home |
-| `/about` | About |
-| `/services` | Services |
-| `/contact` | Contact. This page renders on each request. |
-| `/legal` | Privacy policy |
+| Route       | Page                                        |
+| :---------- | :------------------------------------------ |
+| `/`         | Home                                        |
+| `/about`    | About                                       |
+| `/services` | Services                                    |
+| `/contact`  | Contact. This page renders on each request. |
+| `/legal`    | Privacy policy                              |
 
 The contact form posts to `/api/contact`. The newsletter form posts to `/api/subscribe`.
 
@@ -45,13 +45,13 @@ The contact form posts to `/api/contact`. The newsletter form posts to `/api/sub
 
 Run these from the project root.
 
-| Command | Action |
-| :---------------- | :--------------------------------------------- |
-| `npm install` | Install dependencies. GitHub SSH access is required for the theme. |
-| `npm run dev` | Start the local server at `http://localhost:4321` |
-| `npm run build` | Build the production site into `./dist/` |
-| `npm run preview` | Preview the production build locally |
-| `npx wrangler deploy` | Deploy the Worker after a build |
+| Command               | Action                                                             |
+| :-------------------- | :----------------------------------------------------------------- |
+| `npm install`         | Install dependencies. GitHub SSH access is required for the theme. |
+| `npm run dev`         | Start the local server at `http://localhost:4321`                  |
+| `npm run build`       | Build the production site into `./dist/`                           |
+| `npm run preview`     | Preview the production build locally                               |
+| `npx wrangler deploy` | Deploy the Worker after a build                                    |
 
 ## Forms
 

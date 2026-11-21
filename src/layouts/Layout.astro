@@ -26,7 +26,9 @@ interface Props {
 const { title, description, noindex = false, image, imageAlt } = Astro.props;
 const siteUrl = Astro.site ?? new URL(Astro.url.origin);
 const pageTitle = fullTitle(title, site.title);
-const canonical = noindex ? undefined : canonicalUrl(siteUrl, Astro.url.pathname);
+const canonical = noindex
+	? undefined
+	: canonicalUrl(siteUrl, Astro.url.pathname);
 const siteImage = seo.image?.src ? resolveLocalImage(seo.image.src) : undefined;
 const shareSrc = image ?? siteImage?.src;
 const shareAlt = imageAlt ?? (image ? undefined : seo.image?.alt);

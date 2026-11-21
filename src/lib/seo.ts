@@ -14,17 +14,36 @@ export type SeoPage = {
 
 const pages: SeoPage[] = [
 	{ path: '/', title: home.meta.title, description: home.meta.description },
-	{ path: '/services/', title: services.meta.title, description: services.meta.description },
-	{ path: '/about/', title: about.meta.title, description: about.meta.description },
-	{ path: '/contact/', title: contact.meta.title, description: contact.meta.description },
-	{ path: '/legal/', title: legal.meta.title, description: legal.meta.description },
+	{
+		path: '/services/',
+		title: services.meta.title,
+		description: services.meta.description,
+	},
+	{
+		path: '/about/',
+		title: about.meta.title,
+		description: about.meta.description,
+	},
+	{
+		path: '/contact/',
+		title: contact.meta.title,
+		description: contact.meta.description,
+	},
+	{
+		path: '/legal/',
+		title: legal.meta.title,
+		description: legal.meta.description,
+	},
 ];
 
 export function indexablePages(): SeoPage[] {
 	return pages;
 }
 
-export function fullTitle(title: string | undefined, siteName = site.title): string {
+export function fullTitle(
+	title: string | undefined,
+	siteName = site.title,
+): string {
 	const pageTitle = title?.trim() || siteName;
 	if (pageTitle === siteName) return siteName;
 	const suffix = ` — ${siteName}`;
@@ -97,7 +116,10 @@ function identityNodes(siteUrl: URL): GraphNode[] {
 	];
 }
 
-function webPageNode(siteUrl: URL, page: { path: string; title: string; description?: string }): GraphNode {
+function webPageNode(
+	siteUrl: URL,
+	page: { path: string; title: string; description?: string },
+): GraphNode {
 	const url = canonicalUrl(siteUrl, page.path);
 	const orgId = new URL('/#organization', siteUrl).href;
 	const websiteId = new URL('/#website', siteUrl).href;
@@ -124,10 +146,16 @@ export function buildPageGraph(
 	};
 }
 
-export function buildCorpusGraph(siteUrl: URL): { '@context': string; '@graph': GraphNode[] } {
+export function buildCorpusGraph(siteUrl: URL): {
+	'@context': string;
+	'@graph': GraphNode[];
+} {
 	return {
 		'@context': 'https://schema.org',
-		'@graph': [...identityNodes(siteUrl), ...indexablePages().map((page) => webPageNode(siteUrl, page))],
+		'@graph': [
+			...identityNodes(siteUrl),
+			...indexablePages().map((page) => webPageNode(siteUrl, page)),
+		],
 	};
 }
 

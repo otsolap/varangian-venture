@@ -1,80 +1,88 @@
 {
-  "meta": {
-    "title": "Varangian Venture",
-    "description": "Crafted. Ready. Yours."
-  },
-  "hero": {
-    "title": "Your Digital Odyssey Begins.",
-    "description": "With a keen eye for detail and a passion for perfection, I guide your digital journey, ensuring a memorable online presence.",
-    "alignImage": "right",
-    "image": {
-      "src": "/images/heroes/varangian.webp",
-      "alt": "A Varangian warrior standing in a longship with an axe, painted as a mosaic"
-    },
-    "buttons": [
-      { "title": "Work with me", "href": "/services", "selectTheme": "primary" },
-      { "title": "Get to know me", "href": "/about", "selectTheme": "secondary" }
-    ]
-  },
-  "cards": {
-    "title": "The Essentials",
-    "description": "Handpicked tools and strategies, crafted meticulously for your online odyssey, ensuring every step is a leap towards success.",
-    "cards": [
-      {
-        "title": "Design",
-        "description": "Forging designs with the precision of a seasoned craftsman. Dive into a world of aesthetics where modern techniques merge with artisan dedication, ensuring your online presence is both a work of art and a beacon of quality.",
-        "image": {
-          "src": "/images/emblems/kirjoituspoyta-ikoni.webp",
-          "alt": ""
-        }
-      },
-      {
-        "title": "Website Building",
-        "description": "Crafting seamless digital landscapes tailored uniquely for your brand. Dive into the vast digital seas with a platform that reflects your vision, resonates with your audience, and stands tall amidst the competition. Your journey begins here, anchored by expertise and passion.",
-        "image": {
-          "src": "/images/emblems/craftsman-tools-variantti-ikoni.webp",
-          "alt": ""
-        }
-      },
-      {
-        "title": "Training",
-        "description": "Beyond guidance, a treasure trove of knowledge. Not only will I walk you through your digital domain, but you'll also receive comprehensive resources to help you navigate with confidence. Empowerment in every click, and information at your fingertips.",
-        "image": {
-          "src": "/images/emblems/laurel-wreath-ikoni.webp",
-          "alt": ""
-        }
-      },
-      {
-        "title": "Hosting",
-        "description": "Sturdy as a Viking ship. Venture into the online world with hosting that doesn't just support but enhances your journey. Experience unmatched reliability, blazing speed, and robustness, ensuring you're ready for any storm the digital seas might throw, making your digital voyage smooth and hassle-free.",
-        "image": {
-          "src": "/images/emblems/laiva-ikoni.webp",
-          "alt": ""
-        }
-      }
-    ]
-  },
-  "textAndImage": {
-    "title": "Ready to set sail?",
-    "description": "In the vast expanse of the online world, it's easy to feel lost amidst countless competitors. Navigating this environment requires more than just a vision—it demands expertise, precision, and an understanding of the ever-evolving landscape. That's where Varangian Venture comes in. Offering meticulously crafted designs, expansive training resources, and unwavering guidance, we're here to ensure that your digital venture doesn't just set sail, but truly thrives. Embrace a partnership that transforms your challenges into tangible successes and steers your aspirations to online prominence.",
-    "alignImage": "left",
-    "image": {
-      "src": "/images/handshake.webp",
-      "alt": "Byzantine mosaic of a warrior and a noble shaking hands"
-    }
-  },
-  "banner": {
-    "title": "Embark on Your Digital Odyssey",
-    "description": "Unlock the potential of your online venture. Let's chart the course together.",
-    "selectTheme": "secondary",
-    "image": {
-      "src": "/images/emblems/kompassi_logo_02.webp",
-      "alt": ""
-    },
-    "button": {
-      "title": "Get in touch",
-      "href": "/contact",
-      "selectTheme": "primary"
-    }
-  }
+	"meta": {
+		"title": "Varangian Venture",
+		"description": "Crafted. Ready. Yours."
+	},
+	"hero": {
+		"title": "Your Digital Odyssey Begins.",
+		"description": "With a keen eye for detail and a passion for perfection, I guide your digital journey, ensuring a memorable online presence.",
+		"alignImage": "right",
+		"image": {
+			"src": "/images/heroes/varangian.webp",
+			"alt": "A Varangian warrior standing in a longship with an axe, painted as a mosaic"
+		},
+		"buttons": [
+			{
+				"title": "Work with me",
+				"href": "/services",
+				"selectTheme": "primary"
+			},
+			{
+				"title": "Get to know me",
+				"href": "/about",
+				"selectTheme": "secondary"
+			}
+		]
+	},
+	"cards": {
+		"title": "The Essentials",
+		"description": "Handpicked tools and strategies, crafted meticulously for your online odyssey, ensuring every step is a leap towards success.",
+		"cards": [
+			{
+				"title": "Design",
+				"description": "Forging designs with the precision of a seasoned craftsman. Dive into a world of aesthetics where modern techniques merge with artisan dedication, ensuring your online presence is both a work of art and a beacon of quality.",
+				"image": {
+					"src": "/images/emblems/kirjoituspoyta-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Website Building",
+				"description": "Crafting seamless digital landscapes tailored uniquely for your brand. Dive into the vast digital seas with a platform that reflects your vision, resonates with your audience, and stands tall amidst the competition. Your journey begins here, anchored by expertise and passion.",
+				"image": {
+					"src": "/images/emblems/craftsman-tools-variantti-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Training",
+				"description": "Beyond guidance, a treasure trove of knowledge. Not only will I walk you through your digital domain, but you'll also receive comprehensive resources to help you navigate with confidence. Empowerment in every click, and information at your fingertips.",
+				"image": {
+					"src": "/images/emblems/laurel-wreath-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Hosting",
+				"description": "Sturdy as a Viking ship. Venture into the online world with hosting that doesn't just support but enhances your journey. Experience unmatched reliability, blazing speed, and robustness, ensuring you're ready for any storm the digital seas might throw, making your digital voyage smooth and hassle-free.",
+				"image": {
+					"src": "/images/emblems/laiva-ikoni.webp",
+					"alt": ""
+				}
+			}
+		]
+	},
+	"textAndImage": {
+		"title": "Ready to set sail?",
+		"description": "In the vast expanse of the online world, it's easy to feel lost amidst countless competitors. Navigating this environment requires more than just a vision—it demands expertise, precision, and an understanding of the ever-evolving landscape. That's where Varangian Venture comes in. Offering meticulously crafted designs, expansive training resources, and unwavering guidance, we're here to ensure that your digital venture doesn't just set sail, but truly thrives. Embrace a partnership that transforms your challenges into tangible successes and steers your aspirations to online prominence.",
+		"alignImage": "left",
+		"image": {
+			"src": "/images/handshake.webp",
+			"alt": "Byzantine mosaic of a warrior and a noble shaking hands"
+		}
+	},
+	"banner": {
+		"title": "Embark on Your Digital Odyssey",
+		"description": "Unlock the potential of your online venture. Let's chart the course together.",
+		"selectTheme": "secondary",
+		"image": {
+			"src": "/images/emblems/kompassi_logo_02.webp",
+			"alt": ""
+		},
+		"button": {
+			"title": "Get in touch",
+			"href": "/contact",
+			"selectTheme": "primary"
+		}
+	}
 }

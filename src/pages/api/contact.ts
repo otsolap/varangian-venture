@@ -87,12 +87,7 @@ export const POST: APIRoute = async ({ request }) => {
 
 	const to = CONTACT_TO;
 	const from = CONTACT_FROM || CONTACT_TO;
-	const text = [
-		`Name: ${name}`,
-		`Email: ${email}`,
-		'',
-		message,
-	].join('\n');
+	const text = [`Name: ${name}`, `Email: ${email}`, '', message].join('\n');
 
 	try {
 		const mail = (env as { EMAIL?: EmailBinding }).EMAIL;
@@ -113,7 +108,10 @@ export const POST: APIRoute = async ({ request }) => {
 		return reply(
 			request,
 			500,
-			{ ok: false, message: 'The message did not send. Please try again in a moment.' },
+			{
+				ok: false,
+				message: 'The message did not send. Please try again in a moment.',
+			},
 			`${contactUrl}?error=send`,
 		);
 	}
