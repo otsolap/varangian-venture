@@ -7,7 +7,20 @@ const allowedPaths = new Set(
 	Object.values(routes).flatMap((paths) => Object.values(paths)),
 );
 
+const pathIds = new Map<string, RouteId>(
+	(Object.entries(routes) as [RouteId, (typeof routes)[RouteId]][]).flatMap(
+		([id, paths]) =>
+			Object.values(paths).map((path) => [path, id] as [string, RouteId]),
+	),
+);
+
 export function pathFor(id: RouteId, locale: Locale): string {
+	return routes[id][locale];
+}
+
+export function localizeHref(href: string, locale: Locale): string {
+	const id = pathIds.get(href);
+	if (!id) return href;
 	return routes[id][locale];
 }
 

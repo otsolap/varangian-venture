@@ -4,9 +4,20 @@ import cloudflare from '@astrojs/cloudflare';
 import sitemap from '@astrojs/sitemap';
 import varangianTheme from 'varangian-theme';
 
+const locale = process.env.SITE_LOCALE === 'fi' ? 'fi' : 'en';
+const site =
+	locale === 'fi'
+		? 'https://varjaginkaarti.fi'
+		: 'https://varangianventure.com';
+
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://varangianventure.com',
+	site,
+	vite: {
+		define: {
+			'process.env.SITE_LOCALE': JSON.stringify(locale),
+		},
+	},
 	adapter: cloudflare({
 		imageService: 'compile',
 		prerenderEnvironment: 'node',

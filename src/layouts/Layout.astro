@@ -2,7 +2,7 @@
 import ThemeLayout from 'varangian-theme/layouts/Layout.astro';
 import '../styles/fonts.css';
 import { resolveLocalImage } from 'varangian-theme/lib/images.ts';
-import { copy } from '../lib/locale';
+import { copy, locale } from '../lib/locale';
 import {
 	absoluteUrl,
 	buildPageGraph,
@@ -14,6 +14,7 @@ import {
 } from '../lib/seo';
 
 const { navigation, site, seo } = copy;
+const openGraphLocale = locale === 'fi' ? 'fi_FI' : 'en_US';
 
 interface Props {
 	title?: string;
@@ -45,6 +46,8 @@ const jsonLd = noindex
 ---
 
 <ThemeLayout
+	lang={locale}
+	locale={openGraphLocale}
 	navigation={navigation}
 	pageTitle={pageTitle}
 	description={description}

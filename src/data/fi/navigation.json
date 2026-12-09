@@ -1,0 +1,44 @@
+{
+	"header": {
+		"title": "Varangian Venture",
+		"slogan": "Crafted. Ready. Yours.",
+		"callToAction": {
+			"title": "Work with me",
+			"href": "/contact"
+		},
+		"links": [
+			{ "title": "Services", "href": "/services", "icon": "compass" },
+			{ "title": "About", "href": "/about", "icon": "spider-web" },
+			{ "title": "Contact", "href": "/contact", "icon": "send" }
+		]
+	},
+	"footer": {
+		"social": {
+			"title": "Follow",
+			"links": [
+				{
+					"title": "otso@varangianventure.com",
+					"href": "mailto:otso@varangianventure.com",
+					"icon": "email-outline"
+				},
+				{
+					"title": "@otso_lap",
+					"href": "https://x.com/@otso_lap",
+					"isExternal": true,
+					"icon": "x-logo"
+				}
+			]
+		},
+		"brand": {
+			"title": "Varangian",
+			"description": "Embark on your digital odyssey, steering your business towards unparalleled online horizons."
+		},
+		"subFooter": {
+			"title": "Varangian Venture",
+			"link": {
+				"title": "Privacy Policy",
+				"href": "/legal"
+			}
+		}
+	}
+}

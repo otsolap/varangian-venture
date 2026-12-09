@@ -1,0 +1,31 @@
+---
+import About from '../views/About.astro';
+import Contact from '../views/Contact.astro';
+import Legal from '../views/Legal.astro';
+import Services from '../views/Services.astro';
+import { localePath } from '../lib/locale';
+
+export const prerender = true;
+
+type PageId = 'about' | 'services' | 'contact' | 'legal';
+
+export function getStaticPaths() {
+	const pageIds: PageId[] = ['about', 'services', 'contact', 'legal'];
+
+	return pageIds.map((id) => ({
+		params: { slug: localePath(id).replace(/^\//, '') },
+		props: { id },
+	}));
+}
+
+interface Props {
+	id: PageId;
+}
+
+const { id } = Astro.props;
+---
+
+{id === 'about' && <About />}
+{id === 'services' && <Services />}
+{id === 'contact' && <Contact />}
+{id === 'legal' && <Legal />}

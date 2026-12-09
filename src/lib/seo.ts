@@ -1,4 +1,4 @@
-import { copy } from './locale';
+import { copy, locale, localePath } from './locale';
 
 const { site, seo, home, about, services, contact, legal } = copy;
 
@@ -9,24 +9,28 @@ export type SeoPage = {
 };
 
 const pages: SeoPage[] = [
-	{ path: '/', title: home.meta.title, description: home.meta.description },
 	{
-		path: '/services/',
+		path: localePath('home'),
+		title: home.meta.title,
+		description: home.meta.description,
+	},
+	{
+		path: localePath('services'),
 		title: services.meta.title,
 		description: services.meta.description,
 	},
 	{
-		path: '/about/',
+		path: localePath('about'),
 		title: about.meta.title,
 		description: about.meta.description,
 	},
 	{
-		path: '/contact/',
+		path: localePath('contact'),
 		title: contact.meta.title,
 		description: contact.meta.description,
 	},
 	{
-		path: '/legal/',
+		path: localePath('legal'),
 		title: legal.meta.title,
 		description: legal.meta.description,
 	},
@@ -74,8 +78,8 @@ export function absoluteUrl(siteUrl: URL, value: string): string {
 type GraphNode = Record<string, unknown>;
 
 function identityNodes(siteUrl: URL): GraphNode[] {
-	const homeUrl = canonicalUrl(siteUrl, '/');
-	const aboutUrl = canonicalUrl(siteUrl, '/about/');
+	const homeUrl = canonicalUrl(siteUrl, localePath('home'));
+	const aboutUrl = canonicalUrl(siteUrl, localePath('about'));
 	const orgId = new URL('/#organization', siteUrl).href;
 	const personId = new URL('/#person', siteUrl).href;
 	const websiteId = new URL('/#website', siteUrl).href;
@@ -107,7 +111,7 @@ function identityNodes(siteUrl: URL): GraphNode[] {
 			name: site.title,
 			description: site.description,
 			publisher: { '@id': orgId },
-			inLanguage: 'en',
+			inLanguage: locale,
 		},
 	];
 }
@@ -128,7 +132,7 @@ function webPageNode(
 		...(page.description ? { description: page.description } : {}),
 		isPartOf: { '@id': websiteId },
 		about: { '@id': orgId },
-		inLanguage: 'en',
+		inLanguage: locale,
 	};
 }
 

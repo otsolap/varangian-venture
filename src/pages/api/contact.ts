@@ -3,6 +3,7 @@ export const prerender = false;
 import type { APIRoute } from 'astro';
 import { CONTACT_FROM, CONTACT_TO } from 'astro:env/server';
 import { env } from 'cloudflare:workers';
+import { localePath } from '../../lib/locale';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -39,7 +40,7 @@ function reply(
 
 export const POST: APIRoute = async ({ request }) => {
 	const url = new URL(request.url);
-	const contactUrl = new URL('/contact', url.origin);
+	const contactUrl = new URL(localePath('contact'), url.origin);
 	const origin = request.headers.get('origin');
 
 	if (origin && origin !== url.origin) {
