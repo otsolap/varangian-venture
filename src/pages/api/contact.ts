@@ -3,7 +3,9 @@ export const prerender = false;
 import type { APIRoute } from 'astro';
 import { CONTACT_FROM, CONTACT_TO } from 'astro:env/server';
 import { env } from 'cloudflare:workers';
-import { localePath } from '../../lib/locale';
+import { copy, localePath } from '../../lib/locale';
+
+const messages = copy.forms.contactApi;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -47,7 +49,7 @@ export const POST: APIRoute = async ({ request }) => {
 		return reply(
 			request,
 			403,
-			{ ok: false, message: 'The form could not be sent.' },
+			{ ok: false, message: messages.forbidden },
 			`${contactUrl}?error=1`,
 		);
 	}
@@ -59,7 +61,7 @@ export const POST: APIRoute = async ({ request }) => {
 		return reply(
 			request,
 			200,
-			{ ok: true, message: 'Message sent.' },
+			{ ok: true, message: messages.honeypot },
 			`${contactUrl}?sent=1`,
 		);
 	}
@@ -72,7 +74,7 @@ export const POST: APIRoute = async ({ request }) => {
 		return reply(
 			request,
 			400,
-			{ ok: false, message: 'Name, email, and message are required.' },
+			{ ok: false, message: messages.missing },
 			`${contactUrl}?error=missing`,
 		);
 	}
@@ -81,14 +83,19 @@ export const POST: APIRoute = async ({ request }) => {
 		return reply(
 			request,
 			400,
-			{ ok: false, message: 'Check the form fields and try again.' },
+			{ ok: false, message: messages.invalid },
 			`${contactUrl}?error=invalid`,
 		);
 	}
 
 	const to = CONTACT_TO;
 	const from = CONTACT_FROM || CONTACT_TO;
-	const text = [`Name: ${name}`, `Email: ${email}`, '', message].join('\n');
+	const text = [
+		`${messages.nameLabel}: ${name}`,
+		`${messages.emailLabel}: ${email}`,
+		'',
+		message,
+	].join('\n');
 
 	try {
 		const mail = (env as { EMAIL?: EmailBinding }).EMAIL;
@@ -101,7 +108,7 @@ export const POST: APIRoute = async ({ request }) => {
 			to,
 			from,
 			replyTo: email,
-			subject: `Contact form: ${name}`,
+			subject: `${messages.subject}: ${name}`,
 			text,
 		});
 	} catch {
@@ -111,7 +118,7 @@ export const POST: APIRoute = async ({ request }) => {
 			500,
 			{
 				ok: false,
-				message: 'The message did not send. Please try again in a moment.',
+				message: messages.sendFailed,
 			},
 			`${contactUrl}?error=send`,
 		);
@@ -120,7 +127,7 @@ export const POST: APIRoute = async ({ request }) => {
 	return reply(
 		request,
 		200,
-		{ ok: true, message: 'Message sent. I will get back to you soon.' },
+		{ ok: true, message: messages.sent },
 		`${contactUrl}?sent=1`,
 	);
 };

@@ -1,60 +1,60 @@
 {
 	"meta": {
-		"title": "Varangian Venture",
-		"description": "Crafted. Ready. Yours."
+		"title": "Varjagin kaarti",
+		"description": "Tehty. Valmis. Sinun."
 	},
 	"hero": {
-		"title": "Your Digital Odyssey Begins.",
-		"description": "With a keen eye for detail and a passion for perfection, I guide your digital journey, ensuring a memorable online presence.",
+		"title": "Digitaalinen matkasi alkaa.",
+		"description": "Ohjaan digitaalista matkaasi tarkasti ja huolella, jotta verkkonäkyvyytesi jää mieleen.",
 		"alignImage": "right",
 		"image": {
 			"src": "/images/heroes/varangian.webp",
-			"alt": "A Varangian warrior standing in a longship with an axe, painted as a mosaic"
+			"alt": "Varjagisoturi seisoo viikinkilaivassa kirves kädessään. Kuva on mosaiikkia."
 		},
 		"buttons": [
 			{
-				"title": "Work with me",
+				"title": "Tee yhteistyötä",
 				"href": "/services",
 				"selectTheme": "primary"
 			},
 			{
-				"title": "Get to know me",
+				"title": "Tutustu minuun",
 				"href": "/about",
 				"selectTheme": "secondary"
 			}
 		]
 	},
 	"cards": {
-		"title": "The Essentials",
-		"description": "Handpicked tools and strategies, crafted meticulously for your online odyssey, ensuring every step is a leap towards success.",
+		"title": "Olennaiset",
+		"description": "Valitut työkalut ja tavat verkkomatkaasi varten. Jokainen askel vie kohti tulosta.",
 		"cards": [
 			{
-				"title": "Design",
-				"description": "Forging designs with the precision of a seasoned craftsman. Dive into a world of aesthetics where modern techniques merge with artisan dedication, ensuring your online presence is both a work of art and a beacon of quality.",
+				"title": "Suunnittelu",
+				"description": "Suunnittelen jäljen kuin kokenut tekijä. Nykyiset keinot ja käsityöläisen huolellisuus tekevät verkkonäkyvyydestäsi sekä taidetta että laatua.",
 				"image": {
 					"src": "/images/emblems/kirjoituspoyta-ikoni.webp",
 					"alt": ""
 				}
 			},
 			{
-				"title": "Website Building",
-				"description": "Crafting seamless digital landscapes tailored uniquely for your brand. Dive into the vast digital seas with a platform that reflects your vision, resonates with your audience, and stands tall amidst the competition. Your journey begins here, anchored by expertise and passion.",
+				"title": "Verkkosivut",
+				"description": "Rakennan brändillesi sopivan sivuston. Se kertoo näkemyksesi, puhuttelee yleisöäsi ja kestää vertailun. Matka alkaa tästä.",
 				"image": {
 					"src": "/images/emblems/craftsman-tools-variantti-ikoni.webp",
 					"alt": ""
 				}
 			},
 			{
-				"title": "Training",
-				"description": "Beyond guidance, a treasure trove of knowledge. Not only will I walk you through your digital domain, but you'll also receive comprehensive resources to help you navigate with confidence. Empowerment in every click, and information at your fingertips.",
+				"title": "Opastus",
+				"description": "Et saa vain opastusta. Saat aineiston, jonka avulla kuljet sivustollasi itse. Tieto on käsilläsi.",
 				"image": {
 					"src": "/images/emblems/laurel-wreath-ikoni.webp",
 					"alt": ""
 				}
 			},
 			{
-				"title": "Hosting",
-				"description": "Sturdy as a Viking ship. Venture into the online world with hosting that doesn't just support but enhances your journey. Experience unmatched reliability, blazing speed, and robustness, ensuring you're ready for any storm the digital seas might throw, making your digital voyage smooth and hassle-free.",
+				"title": "Ylläpito",
+				"description": "Ylläpito on tukeva kuin viikinkilaiva. Se kantaa matkaa, on nopea ja kestää myrskyn. Verkkoretki pysyy sujuvana.",
 				"image": {
 					"src": "/images/emblems/laiva-ikoni.webp",
 					"alt": ""
@@ -63,24 +63,24 @@
 		]
 	},
 	"textAndImage": {
-		"title": "Ready to set sail?",
-		"description": "In the vast expanse of the online world, it's easy to feel lost amidst countless competitors. Navigating this environment requires more than just a vision—it demands expertise, precision, and an understanding of the ever-evolving landscape. That's where Varangian Venture comes in. Offering meticulously crafted designs, expansive training resources, and unwavering guidance, we're here to ensure that your digital venture doesn't just set sail, but truly thrives. Embrace a partnership that transforms your challenges into tangible successes and steers your aspirations to online prominence.",
+		"title": "Valmis lähtöön?",
+		"description": "Verkon keskellä on helppo eksyä kilpailijoiden joukkoon. Pelkkä näky ei riitä. Tarvitset osaamista, tarkkuutta ja tuntumaa alaan, joka muuttuu. Siihen Varjagin kaarti on tehty. Saat huolella tehdyn suunnittelun, opastusaineiston ja selvän suunnan. Kumppanuus muuttaa esteet tuloksiksi ja vie hankkeesi esiin verkossa.",
 		"alignImage": "left",
 		"image": {
 			"src": "/images/handshake.webp",
-			"alt": "Byzantine mosaic of a warrior and a noble shaking hands"
+			"alt": "Bysanttilainen mosaiikki, jossa soturi ja aatelinen kättelevät."
 		}
 	},
 	"banner": {
-		"title": "Embark on Your Digital Odyssey",
-		"description": "Unlock the potential of your online venture. Let's chart the course together.",
+		"title": "Lähde digitaaliselle matkalle",
+		"description": "Avaa verkkohankkeesi mahdollisuudet. Katsotaan suunta yhdessä.",
 		"selectTheme": "secondary",
 		"image": {
 			"src": "/images/emblems/kompassi_logo_02.webp",
 			"alt": ""
 		},
 		"button": {
-			"title": "Get in touch",
+			"title": "Ota yhteyttä",
 			"href": "/contact",
 			"selectTheme": "primary"
 		}

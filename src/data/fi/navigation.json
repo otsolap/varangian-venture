@@ -1,20 +1,20 @@
 {
 	"header": {
-		"title": "Varangian Venture",
-		"slogan": "Crafted. Ready. Yours.",
+		"title": "Varjagin kaarti",
+		"slogan": "Tehty. Valmis. Sinun.",
 		"callToAction": {
-			"title": "Work with me",
+			"title": "Tee yhteistyötä",
 			"href": "/contact"
 		},
 		"links": [
-			{ "title": "Services", "href": "/services", "icon": "compass" },
-			{ "title": "About", "href": "/about", "icon": "spider-web" },
-			{ "title": "Contact", "href": "/contact", "icon": "send" }
+			{ "title": "Palvelut", "href": "/services", "icon": "compass" },
+			{ "title": "Minusta", "href": "/about", "icon": "spider-web" },
+			{ "title": "Yhteys", "href": "/contact", "icon": "send" }
 		]
 	},
 	"footer": {
 		"social": {
-			"title": "Follow",
+			"title": "Seuraa",
 			"links": [
 				{
 					"title": "otso@varangianventure.com",
@@ -30,13 +30,13 @@
 			]
 		},
 		"brand": {
-			"title": "Varangian",
-			"description": "Embark on your digital odyssey, steering your business towards unparalleled online horizons."
+			"title": "Varjagi",
+			"description": "Lähde digitaaliselle matkalle ja ohjaa yrityksesi verkossa eteenpäin."
 		},
 		"subFooter": {
-			"title": "Varangian Venture",
+			"title": "Varjagin kaarti",
 			"link": {
-				"title": "Privacy Policy",
+				"title": "Tietosuoja",
 				"href": "/legal"
 			}
 		}

@@ -1,17 +1,17 @@
 {
 	"meta": {
-		"title": "404 - Page Not Found — Varangian Venture",
-		"description": "Unfortunately, the page you were looking for cannot be found.",
+		"title": "404 — sivua ei löydy — Varjagin kaarti",
+		"description": "Etsimääsi sivua ei löydy.",
 		"noindex": true
 	},
-	"title": "404 - Page Not Found",
+	"title": "404 — sivua ei löydy",
 	"description": [
-		"Unfortunately, the page you were looking for cannot be found it might have been moved or deleted.",
-		"If you typed the address directly into the browsers address bar, you might want to double-check to make sure that no typing errors have slipped in.",
-		"Here are some useful links that could help you track down the content you're looking for"
+		"Etsimääsi sivua ei löydy. Se on saatettu siirtää tai poistaa.",
+		"Jos kirjoitit osoitteen itse, tarkista ettei siihen jäänyt kirjoitusvirhettä.",
+		"Näistä linkeistä voit jatkaa etsimistä."
 	],
 	"buttons": [
-		{ "title": "Home", "href": "/" },
-		{ "title": "My services", "href": "/services" }
+		{ "title": "Etusivu", "href": "/" },
+		{ "title": "Palveluni", "href": "/services" }
 	]
 }
