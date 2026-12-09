@@ -1,0 +1,7 @@
+{
+	"home": { "en": "/", "fi": "/" },
+	"about": { "en": "/about", "fi": "/minusta" },
+	"services": { "en": "/services", "fi": "/palvelut" },
+	"contact": { "en": "/contact", "fi": "/yhteys" },
+	"legal": { "en": "/legal", "fi": "/tietosuoja" }
+}

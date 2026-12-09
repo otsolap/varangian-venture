@@ -1,3 +1,4 @@
+import { assertInternalLinks, pathFor, type RouteId } from './routes';
 import notFound from '../data/en/404.json';
 import about from '../data/en/about.json';
 import contact from '../data/en/contact.json';
@@ -23,3 +24,9 @@ export const copy = {
 	services,
 	site,
 };
+
+export function localePath(id: RouteId): string {
+	return pathFor(id, locale);
+}
+
+assertInternalLinks(copy);
