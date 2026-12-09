@@ -3,8 +3,9 @@ export const prerender = false;
 
 import Layout from '../layouts/Layout.astro';
 import ContactForm from 'varangian-theme/components/blocks/ContactForm.astro';
-import contact from '../data/contact.json';
-import forms from '../data/forms.json';
+import { copy } from '../lib/locale';
+
+const { contact, forms } = copy;
 ---
 
 <Layout {...(contact.meta ?? {})}>

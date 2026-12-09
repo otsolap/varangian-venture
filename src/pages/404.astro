@@ -1,6 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import notFound from '../data/404.json';
+import { copy } from '../lib/locale';
+
+const { notFound } = copy;
 
 const paragraphs = notFound.description.filter(Boolean);
 const buttons = notFound.buttons.filter((button) => button.href);

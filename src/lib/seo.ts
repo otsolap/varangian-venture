@@ -1,10 +1,6 @@
-import site from '../data/site.json';
-import seo from '../data/seo.json';
-import home from '../data/home.json';
-import about from '../data/about.json';
-import services from '../data/services.json';
-import contact from '../data/contact.json';
-import legal from '../data/legal.json';
+import { copy } from './locale';
+
+const { site, seo, home, about, services, contact, legal } = copy;
 
 export type SeoPage = {
 	path: string;

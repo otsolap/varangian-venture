@@ -1,9 +1,8 @@
 ---
 import ThemeLayout from 'varangian-theme/layouts/Layout.astro';
 import '../styles/fonts.css';
-import navigation from '../data/navigation.json';
-import site from '../data/site.json';
-import seo from '../data/seo.json';
+import { resolveLocalImage } from 'varangian-theme/lib/images.ts';
+import { copy } from '../lib/locale';
 import {
 	absoluteUrl,
 	buildPageGraph,
@@ -13,7 +12,8 @@ import {
 	serializeJsonLd,
 	twitterSite,
 } from '../lib/seo';
-import { resolveLocalImage } from 'varangian-theme/lib/images.ts';
+
+const { navigation, site, seo } = copy;
 
 interface Props {
 	title?: string;
