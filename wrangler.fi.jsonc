@@ -10,6 +10,16 @@
 		"binding": "ASSETS",
 		"directory": "./dist",
 	},
+	"routes": [
+		{
+			"pattern": "varjaginkaarti.fi",
+			"custom_domain": true,
+		},
+		{
+			"pattern": "www.varjaginkaarti.fi",
+			"custom_domain": true,
+		},
+	],
 	"send_email": [
 		{
 			"name": "EMAIL",
