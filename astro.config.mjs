@@ -13,6 +13,7 @@ const site =
 // https://astro.build/config
 export default defineConfig({
 	site,
+	outDir: `./dist/${locale}`,
 	vite: {
 		define: {
 			'process.env.SITE_LOCALE': JSON.stringify(locale),
@@ -21,6 +22,7 @@ export default defineConfig({
 	adapter: cloudflare({
 		imageService: 'compile',
 		prerenderEnvironment: 'node',
+		configPath: locale === 'fi' ? './wrangler.fi.jsonc' : undefined,
 	}),
 	integrations: [varangianTheme(), sitemap()],
 	session: false,

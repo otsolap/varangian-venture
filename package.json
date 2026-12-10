@@ -9,7 +9,9 @@
 	},
 	"scripts": {
 		"dev": "astro dev",
-		"build": "astro build",
+		"build": "npm run build:fi && npm run build:en",
+		"build:en": "SITE_LOCALE=en astro build",
+		"build:fi": "SITE_LOCALE=fi astro build",
 		"preview": "astro preview",
 		"astro": "astro",
 		"lint": "eslint .",

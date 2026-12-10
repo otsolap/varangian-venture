@@ -38,20 +38,23 @@ The contact form posts to `/api/contact`. The newsletter form posts to `/api/sub
 │   └── pages/           # routes and API endpoints
 ├── astro.config.mjs
 ├── package.json
-└── wrangler.jsonc
+├── wrangler.jsonc
+└── wrangler.fi.jsonc
 ```
 
 ## Commands
 
 Run these from the project root.
 
-| Command               | Action                                                             |
-| :-------------------- | :----------------------------------------------------------------- |
-| `npm install`         | Install dependencies. GitHub SSH access is required for the theme. |
-| `npm run dev`         | Start the local server at `http://localhost:4321`                  |
-| `npm run build`       | Build the production site into `./dist/`                           |
-| `npm run preview`     | Preview the production build locally                               |
-| `npx wrangler deploy` | Deploy the Worker after a build                                    |
+| Command               | Action                                                                         |
+| :-------------------- | :----------------------------------------------------------------------------- |
+| `npm install`         | Install dependencies. GitHub SSH access is required for the theme.             |
+| `npm run dev`         | Start the local server at `http://localhost:4321`                              |
+| `npm run build`       | Build both sites into `./dist/en/` and `./dist/fi/`                            |
+| `npm run build:en`    | Build only the English site into `./dist/en/`                                  |
+| `npm run build:fi`    | Build only the Finnish site into `./dist/fi/`                                  |
+| `npm run preview`     | Preview the English build locally                                              |
+| `npx wrangler deploy` | Deploy the Worker from the last build. `npm run build` leaves this on English. |
 
 ## Forms
 
