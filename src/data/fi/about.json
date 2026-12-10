@@ -1,0 +1,62 @@
+{
+	"meta": {
+		"title": "Minusta — Varjagin kaarti",
+		"description": "Rakennan ja tuen yrityksiä, jotka kestävät."
+	},
+	"textAndImage": {
+		"title": "Kuka minä olen? Otso Lappalainen",
+		"description": [
+			"En ole vain innostunut verkosta. Elän siinä. Monet tuntevat minut verkkotekijänä. Itse pidän itseäni tekijänä, joka liikkuu ja pysyy silti yhteydessä. Teen tarkkoja sivustoja ja parannan asiakaskokemusta verkon analytiikan avulla.",
+			"Ruudun ulkopuolella käyn salilla ja harjoittelen thainyrkkeilyä. Ajattelun tarkkuus ja kehon työ tekevät minusta tekijän, joka ottaa haasteen vastaan sekä analyysillä että energialla."
+		],
+		"alignImage": "left",
+		"image": {
+			"src": "/images/otso.png",
+			"alt": "Muotokuva Otso Lappalaisesta."
+		}
+	},
+	"textarea": {
+		"description": [
+			"Varjagin kaarti ei ole vain nimi. Se kertoo matkastani ja työstäni digitaalisten reittien tekijänä. Etsin, sopeudun ja rakennan. Autan sinua kulkemaan verkossa varmasti. Pohjoinen tausta ja liikkuva työ antavat minulle keinot, jotka sopivat juuri sinun hankkeeseesi. Verkkotyösi saa sekä suunnan että perustan.",
+			"Teen ohjelmistoja ja digitaalista markkinointia freelancerina. Työtapani on yhtä suora kuin nimi. Tunnen verkossa kohtaamasi esteet. Muutan ne mahdollisuuksiksi, jotta hankkeesi kestää."
+		]
+	},
+	"cards": {
+		"title": "Olemme hyvä tiimi, jos:",
+		"description": "Verkossa tulos vaatii tekoja, sitkeyttä, strategiaa ja sitoutumista. Jos nämä ovat sinun tapasi, muutamme isot tavoitteet tuloksiksi. Yhdessä rakennamme kumppanuuden, joka kestää.",
+		"cards": [
+			{
+				"title": "Toimit, et vain suunnittele",
+				"description": "Kun viet verkkonäkyä eteenpäin, et jää unelmaan. Toimit. Tiedät, että ajoitus merkitsee, ja otat vastaan verkon muuttuvat haasteet. Näky muuttuu tulokseksi.",
+				"image": {
+					"src": "/images/emblems/kirves-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Sitkeys on veressäsi",
+				"description": "Verkkoyrittäjyyden meri on arvaamaton, ja sinä kestät myrskyn. Este on askelma. Takapakki on tilaisuus, joka vie sinua lähemmäs tavoitetta.",
+				"image": {
+					"src": "/images/emblems/resilliance_icon.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Ajattelet strategiaa",
+				"description": "Tiedät, että pitkä tulos vaatii harkittua panosta. Näet verkon mahdollisuuden ja käytät resurssit niin, että läsnäolo kestää. Tämän päivän panos on huomisen perusta.",
+				"image": {
+					"src": "/images/emblems/kenraali-ikoni (1).webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Sitoudut matkaan",
+				"description": "Omistautumisesi ei horju. Uskot matkaan yhtä paljon kuin maaliin ja annat hankkeelle aikasi. Jatkat, ja kärsivällisyys sekä työ tuottavat tuloksen verkossa.",
+				"image": {
+					"src": "/images/emblems/kadenpuristus-variantti-ikoni.webp",
+					"alt": ""
+				}
+			}
+		]
+	}
+}

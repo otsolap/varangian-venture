@@ -1,0 +1,22 @@
+{
+	"meta": {
+		"title": "Tietosuoja — Varjagin kaarti",
+		"description": "Miten Varjagin kaarti kerää ja käsittelee tietojasi."
+	},
+	"textarea": {
+		"title": "Tietosuoja",
+		"description": [
+			"Kunnioitan yksityisyyttäsi samalla tavalla kuin omaani. Kerään tietoja vain silloin, kun niitä tarvitaan, ja käsittelen niitä huolellisesti ja avoimesti.",
+			"Arkaluonteiset tietosi ovat turvassa. En luovuta niitä muille, ellet itse salli sitä tai laki sitä vaadi.",
+			"Yhteydenottolomakkeella, uutiskirjeen tilauslomakkeella tai sähköpostilla antamasi tiedot tallennetaan turvallisesti. Pyynnöstä voin poistaa henkilötiedot, jotka olet minulle antanut."
+		]
+	},
+	"tools": {
+		"title": "Matomon ja ConvertKitin käyttö",
+		"description": [
+			"Seuraan sivuston käyttöä Matomolla. Hallitsen itse kaiken kerätyn datan. Lisätietoja on Matomon tietosuojaselosteessa.",
+			"Hoidan uutiskirjeen tilaukset ja viestit ConvertKitillä. ConvertKitin tietosuojaseloste kertoo, miten he käsittelevät tietojasi.",
+			"Jos sinulla on kysyttävää tietojesi käsittelystä, ota minuun yhteyttä."
+		]
+	}
+}

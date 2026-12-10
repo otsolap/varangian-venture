@@ -1,9 +1,8 @@
 ---
 import ThemeLayout from 'varangian-theme/layouts/Layout.astro';
 import '../styles/fonts.css';
-import navigation from '../data/navigation.json';
-import site from '../data/site.json';
-import seo from '../data/seo.json';
+import { resolveLocalImage } from 'varangian-theme/lib/images.ts';
+import { copy, locale } from '../lib/locale';
 import {
 	absoluteUrl,
 	buildPageGraph,
@@ -13,7 +12,9 @@ import {
 	serializeJsonLd,
 	twitterSite,
 } from '../lib/seo';
-import { resolveLocalImage } from 'varangian-theme/lib/images.ts';
+
+const { navigation, site, seo, labels } = copy;
+const openGraphLocale = locale === 'fi' ? 'fi_FI' : 'en_US';
 
 interface Props {
 	title?: string;
@@ -45,7 +46,10 @@ const jsonLd = noindex
 ---
 
 <ThemeLayout
+	lang={locale}
+	locale={openGraphLocale}
 	navigation={navigation}
+	labels={labels}
 	pageTitle={pageTitle}
 	description={description}
 	robots={robotsContent(noindex)}

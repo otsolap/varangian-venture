@@ -1,0 +1,233 @@
+{
+	"meta": {
+		"title": "Palvelut — Varjagin kaarti",
+		"description": "Rakennan ja tuen yrityksiä, jotka kestävät."
+	},
+	"hero": {
+		"title": "Aloita verkossa ilman teknistä vaivaa",
+		"description": "Lähde digitaaliselle matkalle ja ohjaa yrityksesi verkossa eteenpäin.",
+		"mediaWidth": true,
+		"image": {
+			"src": "/images/heroes/byzantine_dawn.webp",
+			"alt": "Konstantinopoli kultaisessa illassa. Purjelaivoja Bosporinsalmella."
+		}
+	},
+	"textarea": {
+		"description": [
+			"Haluatko yrittäjänä oman sivuston, mutta et tiedä mistä aloittaa? Pohdit vaihtoehtoja, ja mahdolliset asiakkaat eivät vielä tunne yritystäsi. Tai olet somessa, mutta algoritmi määrää, kuka sinut näkee. Mitä jos algoritmi muuttuu taas ja jäät ulkopuolelle?",
+			"Tiedän, että oman sivuston aloitus voi tuntua raskaalta. Ehkä et tiedä ensimmäistä askelta. Tai olet tutkinut paljon ja vaihtoehtojen määrä pysäyttää sinut. Miten tiedät tekeväsi oikean valinnan?",
+			"Hyvin tehty sivusto on väline sinun ja yleisösi välillä. Siinä näytät palvelusi, erosi ja näkemyksesi, ja yleisö voi ottaa yhteyttä. Se on digitaalinen tonttisi. Sinä olet isäntä ja päätät. Sivusto tekee työtä myös silloin, kun nukut.",
+			"Kuulostaako tämä hyvältä? Kuvittele valmis ratkaisu, joka odottaa sinua. Se vie sinut digitaaliselle matkalle ja ohjaa yrityksesi verkon mahdollisuuksiin."
+		]
+	},
+	"cards": {
+		"title": "Varjagi-teema",
+		"description": "Tehty. Valmis. Sinun. Rakennan nykyaikaisia ohjelmistoja, jotka tekevät sivustosta toimivamman, turvallisemman ja edullisemman.",
+		"cards": [
+			{
+				"title": "Sisältö syntyy helposti",
+				"description": "Rakennan avoimen lähdekoodin välineillä. Tämä sivusto on tehty samoilla välineillä, joita tarjoan sinulle. Sisällönhallinta on selkeä. Teet sisällön ja sivut itse, ilman teknistä osaamista.",
+				"image": {
+					"src": "/images/emblems/sulka-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Tavoita yleisösi",
+				"description": "Ihmiset voivat ottaa sinuun yhteyttä lomakkeella tai sähköpostilla. Samalla kokoat uutiskirjeen tilaajia. Tarjoan valmiit liitännät uutiskirjepalveluihin. Tilaajalista pysyy omassa tietokannassasi. Hallinta ja omistus ovat sinulla.",
+				"image": {
+					"src": "/images/emblems/postikyyhkynen-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Nuotion veto",
+				"description": "Sivuston ulkoasu ja käyttökokemus tehdään yleisösi tarpeisiin. Saat välineet monenlaiseen sisältöön, ilman tiukkaa sivupohjaa. Taustalla Matomo seuraa yleisön liikkeitä. Seurantadata on vain sinun.",
+				"image": {
+					"src": "/images/emblems/bonfire-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Ylläpito ja tuki",
+				"description": "Sivusto on kuin kiinteistö. Sitä hoidetaan ja parannetaan matkan edetessä. En hae nopeaa kauppaa. Katson pitkälle. Seuraan projektejani ja jatkan yhteistyötä myös julkaisun jälkeen.",
+				"image": {
+					"src": "/images/emblems/laiva-ikoni.webp",
+					"alt": ""
+				}
+			}
+		]
+	},
+	"evenIf": {
+		"title": "Pärjäät tämän järjestelmän kanssa, vaikka:",
+		"description": [
+			"Aikataulusi on tiukka.",
+			"Epäilet omaa luovuuttasi.",
+			"Pelkäät, ettei yleisö löydä sinua.",
+			"Verkkoympäristö on sinulle vieras."
+		]
+	},
+	"discover": {
+		"title": "Varjagi-teeman kanssa huomaat",
+		"cards": [
+			{
+				"title": "Sisältö syntyy sujuvasti",
+				"description": "Olen valinnut selkeät ja nykyiset osat, joilla teet rikasta sisältöä brändillesi ja yleisöllesi. Hallitset sisällön myös tiukalla aikataululla tai silloin, kun oma luovuus epäilyttää.",
+				"image": {
+					"src": "/images/emblems/kirjoituspoyta-variantti-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Sinulla on markkinointitalo ympäri vuorokauden",
+				"description": "Keskustelet yleisön kanssa sivustolla, lomakkeilla, sähköpostissa ja uutiskirjeessä. Näet, miten yleisö liikkuu, ja opit mikä heihin osuu.",
+				"image": {
+					"src": "/images/emblems/majakka-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Sinä päätät",
+				"description": "Verkkonäkyvyytesi ei ole somen algoritmin varassa. Sivusto esittelee palveluitasi koko ajan, myös silloin kun teet varsinaista työtäsi.",
+				"image": {
+					"src": "/images/emblems/shakki-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Sait uskollisen varjagikaartin",
+				"description": "Varjagikaarti oli Bysantin keisarien luotettu eliitti. Seison vierelläsi tällä digitaalisella matkalla. Hoidan sivuston ylläpidon ja kehityksen pitkällä tähtäimellä. En myy nopeaa kertakauppaa. Haluan pitkän suhteen, jotta verkkonäkyvyytesi kasvaa ja yrityksesi saa tukea.",
+				"image": {
+					"src": "/images/emblems/varajangi-ikoni.webp",
+					"alt": ""
+				}
+			}
+		]
+	},
+	"plans": {
+		"title": "Varjagi-teema",
+		"description": "Valitse hankkeesi",
+		"cards": [
+			{
+				"title": "Premium: Varjagin retkikunta",
+				"description": "3000€\n0 % ALV\n\nSopii yrittäjälle, joka haluaa kokeilla vettä. Saat yksinkertaisen mutta toimivan sivuston.\n\nBrändillesi suunniteltu ja rakennettu teema.\nYlläpito\nVerkkotunnuksen rekisteröinti\nSähköposti",
+				"image": {
+					"src": "/images/emblems/sotaleiri_ikoni_01.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Deluxe: Odysseian luotsi",
+				"description": "5000€\n0 % ALV\n\nSopii yritykselle, joka hakee kasvua ja yhteyttä yleisöön.\n\nKaikki Premiumista, ja lisäksi:\nKaikki yhdessä ratkaisussa\nUutiskirje yleisön kokoamiseen.\nMatomo-analytiikka liikenteelle. Seuraa yleisöäsi ja ymmärrä sitä.",
+				"image": {
+					"src": "/images/emblems/laiva_ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Ultimate: Konstantinopolin valloitus",
+				"description": "8000€\n0 % ALV\n\nSopii yritykselle, joka haluaa erottuvan verkkonäkyvyyden ja mainoksilla tuotua liikennettä.\n\nKaikki Deluxesta, ja lisäksi:\nMidjourney-liitäntä, jolla saat brändiisi sopivaa tekoälykuvaa. Unohda tylsät kuvapankit ja puhelimella otetut kuvat.\nGoogle Ads -asetus, joka lisää näkyvyyttä ja tavoittavuutta.",
+				"image": {
+					"src": "/images/emblems/konsantinople-ikoni.webp",
+					"alt": ""
+				}
+			}
+		]
+	},
+	"banner": {
+		"title": "Valmis aloittamaan digitaalisen matkan?",
+		"description": "Varaa maksuton puhelu. Puhutaan hankkeestasi ja siitä, miten voin auttaa.",
+		"selectTheme": "secondary",
+		"image": {
+			"src": "/images/emblems/kompassi_logo_02.webp",
+			"alt": ""
+		},
+		"button": {
+			"title": "Lähetä posti osoitteeseen otso@varangianventure.com",
+			"href": "mailto:otso@varangianventure.com",
+			"selectTheme": "primary"
+		}
+	},
+	"textAndImage": {
+		"title": "Hei, olen Otso Lappalainen.",
+		"description": [
+			"Olen tehnyt verkkotyötä pian kymmenen vuotta. Tiedän, miltä aloitus tuntuu. Ohjaan sinut niin, ettet hukkaa aikaa, rahaa ja vaivaa alkuun.",
+			"Olen auttanut yksinyrittäjiä ja suuria yrityksiä tekemään sivustoja, joita on helppo ja miellyttävä käyttää. Osaamiseni on nykyaikaisessa avoimessa teknologiassa. Rakennan ohjelmistoja, jotka tekevät sivustosta toimivamman, turvallisemman ja edullisemman.",
+			"Sinun ei tarvitse arvata, mikä analytiikka, sähköposti tai uutiskirje sopii uudelle sivustolle. Ratkaisuni kokoaa ne yhteen."
+		],
+		"image": {
+			"src": "/images/otso.png",
+			"alt": "Muotokuva Otso Lappalaisesta."
+		}
+	},
+	"accordion": {
+		"title": "Usein kysytyt kysymykset",
+		"description": "Jäikö kysymys? Tässä ovat yleisimmät. Ota yhteyttä, jos jokin aihe jää vielä mietityttämään.",
+		"accordions": [
+			{
+				"title": "Voinko lisätä sivustolle ominaisuuksia myöhemmin?",
+				"description": "Haluan tukea sivustoa pitkään. Keskustelen mielelläni uusista ominaisuuksista julkaisun jälkeen."
+			},
+			{
+				"title": "Voitko tehdä sivustosta monikielisen?",
+				"description": "Alidomainien toiminnan ja liikenteen seurannan takia en tee monikielisiä sivustoja. Voin kuitenkin tarjota erillisen ratkaisun kahdelle verkkotunnukselle."
+			},
+			{
+				"title": "Teetkö verkkokauppoja?",
+				"description": "En tällä hetkellä. Tämä teema sopii tuotteiden ja palveluiden esittelyyn. Se ei ole verkkokauppa. Verkkokauppaan suosittelen Shopify-tekijää."
+			},
+			{
+				"title": "Tarjoatko joustavia maksueriä?",
+				"description": "Kyllä. Käsiraha on puolet valitusta paketista. Loppuosan voimme jakaa kolmen kuukauden maksueriin 20 prosentin korolla."
+			},
+			{
+				"title": "Teetkö logon tai brändin?",
+				"description": "Kyllä. Ultimate-paketissa tarjoan sisällön tekoa tekoälyllä."
+			},
+			{
+				"title": "Teetkö sisältöä tai tekstejä?",
+				"description": "Ultimate-paketti sisältää kuvasisällön teon tekoälyllä."
+			},
+			{
+				"title": "Teetkö hakukoneoptimointia?",
+				"description": "Kun sivusto tehdään nykyisillä välineillä, Google ja muut hakukoneet löytävät sivun jo sen rakenteen takia. Jokaiselle sivulle voi tehdä automaattisen tai oman metatiedon. Sillä ohjaat, miltä sivu näyttää hakutuloksissa ja somessa."
+			},
+			{
+				"title": "Opastatko sivuston hallintaan?",
+				"description": "Kyllä. Kun sivusto on teknisesti valmis, pidän tunnin opastuksen sen käytöstä. Sen jälkeen teet sisältöä itse. Kun sivusto julkaistaan, pidän toisen opastuksen. Sen sisällön sovimme sinun tarpeidesi mukaan."
+			},
+			{
+				"title": "Hoidatko sivuston ylläpidon?",
+				"description": "Kyllä. Se on yksi työn keskeisistä asioista. Ylläpidän sivustoasi."
+			},
+			{
+				"title": "Vaaditko käsirahan ennen aloitusta?",
+				"description": "Kyllä. Käsiraha on puolet valitusta paketista."
+			},
+			{
+				"title": "Miten korjaukset ja palaute hoidetaan työn aikana?",
+				"description": "Asettelun suunnittelussa saat kaksi korjauskierrosta. Sen jälkeen sovimme asettelun ja rakennan teeman. Jos kehityksen aikana pyydetään muutoksia, käsittelen ne erikseen. Pienet työt voin tehdä ilman lisäveloitusta. Jos muutos on suuri, veloitan 110 € tunnilta."
+			},
+			{
+				"title": "Kuinka kauan projekti yleensä kestää?",
+				"description": "Koko projekti kestää noin kolmesta neljään kuukautta. Siihen kuuluvat suunnittelu, rakentaminen, sisällön teko ja julkaisuun valmistautuminen. Korjaukset ja lisäominaisuudet pidentävät aikaa."
+			},
+			{
+				"title": "Mitä kuluja sivustosta tulee julkaisun jälkeen?",
+				"description": "Ylläpito on minun puolellani. Vuosikulu on €€€."
+			},
+			{
+				"title": "Mikä on hyvityskäytäntösi?",
+				"description": "Työ etenee näin. Käymme ensin neuvottelun suunnitelmistasi ja toiveistasi. Sen jälkeen teemme kaksi asettelukierrosta ja sovimme, miten sivusto toimii. Jos emme tässä vaiheessa pääse sopuun, en jatka projektia. Veloitan enintään 1500 € ja palautan loput. Asettelun oikeudet jäävät minulle."
+			},
+			{
+				"title": "Mitä maksutapoja hyväksyt?",
+				"description": "Hyväksyn PayPalin ja tilisiirron. Voin ottaa maksun myös bitcoineina."
+			},
+			{
+				"title": "Onko sivusto tietosuojalakien mukainen?",
+				"description": "Kyllä. Välineet pitävät datan sinun omistuksessasi. Sivusto täyttää oletuksena Euroopan unionin yleisen tietosuoja-asetuksen (GDPR)."
+			}
+		]
+	}
+}

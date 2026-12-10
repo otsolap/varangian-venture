@@ -1,0 +1,35 @@
+{
+	"contactForm": {
+		"title": "Ota yhteyttä",
+		"description": "Kerro hankkeestasi.",
+		"successMessage": "Viesti lähti. Palaan asiaan pian.",
+		"errorMessage": "Viesti ei lähtenyt. Yritä hetken kuluttua uudelleen.",
+		"nameLabel": "Koko nimi",
+		"emailLabel": "Sähköposti",
+		"messageLabel": "Yhteydenoton syy",
+		"sendLabel": "Lähetä",
+		"companyLabel": "Yritys",
+		"missingMessage": "Koko nimi, sähköposti ja viesti ovat pakollisia.",
+		"invalidMessage": "Tarkista kentät ja yritä uudelleen."
+	},
+	"subscribeForm": {
+		"title": "Tilaa uutiskirje",
+		"placeholder": "nimi@osoite.fi",
+		"buttonTitle": "Tilaa",
+		"successMessage": "Tilaus onnistui. Vahvista se sähköpostistasi.",
+		"errorMessage": "Sähköpostia ei voitu lähettää. Yritä hetken kuluttua uudelleen.",
+		"emailLabel": "Sähköposti",
+		"companyLabel": "Yritys"
+	},
+	"contactApi": {
+		"forbidden": "Lomaketta ei voitu lähettää.",
+		"honeypot": "Viesti lähti.",
+		"missing": "Nimi, sähköposti ja viesti ovat pakollisia.",
+		"invalid": "Tarkista kentät ja yritä uudelleen.",
+		"sendFailed": "Viesti ei lähtenyt. Yritä hetken kuluttua uudelleen.",
+		"sent": "Viesti lähti. Palaan asiaan pian.",
+		"subject": "Yhteydenotto",
+		"nameLabel": "Nimi",
+		"emailLabel": "Sähköposti"
+	}
+}

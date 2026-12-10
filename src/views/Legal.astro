@@ -1,7 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Textarea from 'varangian-theme/components/blocks/Textarea.astro';
-import legal from '../data/legal.json';
+import { copy } from '../lib/locale';
+
+const { legal } = copy;
 ---
 
 <Layout {...(legal.meta ?? {})}>

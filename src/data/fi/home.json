@@ -1,0 +1,88 @@
+{
+	"meta": {
+		"title": "Varjagin kaarti",
+		"description": "Tehty. Valmis. Sinun."
+	},
+	"hero": {
+		"title": "Digitaalinen matkasi alkaa.",
+		"description": "Ohjaan digitaalista matkaasi tarkasti ja huolella, jotta verkkonäkyvyytesi jää mieleen.",
+		"alignImage": "right",
+		"image": {
+			"src": "/images/heroes/varangian.webp",
+			"alt": "Varjagisoturi seisoo viikinkilaivassa kirves kädessään. Kuva on mosaiikkia."
+		},
+		"buttons": [
+			{
+				"title": "Tee yhteistyötä",
+				"href": "/services",
+				"selectTheme": "primary"
+			},
+			{
+				"title": "Tutustu minuun",
+				"href": "/about",
+				"selectTheme": "secondary"
+			}
+		]
+	},
+	"cards": {
+		"title": "Olennaiset",
+		"description": "Valitut työkalut ja tavat verkkomatkaasi varten. Jokainen askel vie kohti tulosta.",
+		"cards": [
+			{
+				"title": "Suunnittelu",
+				"description": "Suunnittelen jäljen kuin kokenut tekijä. Nykyiset keinot ja käsityöläisen huolellisuus tekevät verkkonäkyvyydestäsi sekä taidetta että laatua.",
+				"image": {
+					"src": "/images/emblems/kirjoituspoyta-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Verkkosivut",
+				"description": "Rakennan brändillesi sopivan sivuston. Se kertoo näkemyksesi, puhuttelee yleisöäsi ja kestää vertailun. Matka alkaa tästä.",
+				"image": {
+					"src": "/images/emblems/craftsman-tools-variantti-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Opastus",
+				"description": "Et saa vain opastusta. Saat aineiston, jonka avulla kuljet sivustollasi itse. Tieto on käsilläsi.",
+				"image": {
+					"src": "/images/emblems/laurel-wreath-ikoni.webp",
+					"alt": ""
+				}
+			},
+			{
+				"title": "Ylläpito",
+				"description": "Ylläpito on tukeva kuin viikinkilaiva. Se kantaa matkaa, on nopea ja kestää myrskyn. Verkkoretki pysyy sujuvana.",
+				"image": {
+					"src": "/images/emblems/laiva-ikoni.webp",
+					"alt": ""
+				}
+			}
+		]
+	},
+	"textAndImage": {
+		"title": "Valmis lähtöön?",
+		"description": "Verkon keskellä on helppo eksyä kilpailijoiden joukkoon. Pelkkä näky ei riitä. Tarvitset osaamista, tarkkuutta ja tuntumaa alaan, joka muuttuu. Siihen Varjagin kaarti on tehty. Saat huolella tehdyn suunnittelun, opastusaineiston ja selvän suunnan. Kumppanuus muuttaa esteet tuloksiksi ja vie hankkeesi esiin verkossa.",
+		"alignImage": "left",
+		"image": {
+			"src": "/images/handshake.webp",
+			"alt": "Bysanttilainen mosaiikki, jossa soturi ja aatelinen kättelevät."
+		}
+	},
+	"banner": {
+		"title": "Lähde digitaaliselle matkalle",
+		"description": "Avaa verkkohankkeesi mahdollisuudet. Katsotaan suunta yhdessä.",
+		"selectTheme": "secondary",
+		"image": {
+			"src": "/images/emblems/kompassi_logo_02.webp",
+			"alt": ""
+		},
+		"button": {
+			"title": "Ota yhteyttä",
+			"href": "/contact",
+			"selectTheme": "primary"
+		}
+	}
+}

@@ -1,0 +1,31 @@
+// Finnish Worker. Build: npm run build:fi
+// Output: dist/fi/server/wrangler.json
+// Deploy later: npx wrangler deploy -c dist/fi/server/wrangler.json
+{
+	"name": "varjagin-kaarti",
+	"main": "@astrojs/cloudflare/entrypoints/server",
+	"compatibility_date": "2026-09-20",
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+	"assets": {
+		"binding": "ASSETS",
+		"directory": "./dist",
+	},
+	"routes": [
+		{
+			"pattern": "varjaginkaarti.fi",
+			"custom_domain": true,
+		},
+		{
+			"pattern": "www.varjaginkaarti.fi",
+			"custom_domain": true,
+		},
+	],
+	"send_email": [
+		{
+			"name": "EMAIL",
+		},
+	],
+	"observability": {
+		"enabled": true,
+	},
+}

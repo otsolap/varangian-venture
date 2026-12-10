@@ -1,0 +1,17 @@
+{
+	"meta": {
+		"title": "404 — sivua ei löydy — Varjagin kaarti",
+		"description": "Etsimääsi sivua ei löydy.",
+		"noindex": true
+	},
+	"title": "404 — sivua ei löydy",
+	"description": [
+		"Etsimääsi sivua ei löydy. Se on saatettu siirtää tai poistaa.",
+		"Jos kirjoitit osoitteen itse, tarkista ettei siihen jäänyt kirjoitusvirhettä.",
+		"Näistä linkeistä voit jatkaa etsimistä."
+	],
+	"buttons": [
+		{ "title": "Etusivu", "href": "/" },
+		{ "title": "Palveluni", "href": "/services" }
+	]
+}
