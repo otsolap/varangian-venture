@@ -13,7 +13,7 @@ import {
 	twitterSite,
 } from '../lib/seo';
 
-const { navigation, site, seo } = copy;
+const { navigation, site, seo, labels } = copy;
 const openGraphLocale = locale === 'fi' ? 'fi_FI' : 'en_US';
 
 interface Props {
@@ -49,6 +49,7 @@ const jsonLd = noindex
 	lang={locale}
 	locale={openGraphLocale}
 	navigation={navigation}
+	labels={labels}
 	pageTitle={pageTitle}
 	description={description}
 	robots={robotsContent(noindex)}

@@ -10,6 +10,7 @@ import enAbout from '../data/en/about.json';
 import enContact from '../data/en/contact.json';
 import enForms from '../data/en/forms.json';
 import enHome from '../data/en/home.json';
+import enLabels from '../data/en/labels.json';
 import enLegal from '../data/en/legal.json';
 import enNavigation from '../data/en/navigation.json';
 import enSeo from '../data/en/seo.json';
@@ -20,6 +21,7 @@ import fiAbout from '../data/fi/about.json';
 import fiContact from '../data/fi/contact.json';
 import fiForms from '../data/fi/forms.json';
 import fiHome from '../data/fi/home.json';
+import fiLabels from '../data/fi/labels.json';
 import fiLegal from '../data/fi/legal.json';
 import fiNavigation from '../data/fi/navigation.json';
 import fiSeo from '../data/fi/seo.json';
@@ -32,6 +34,7 @@ type Catalog = {
 	contact: typeof enContact;
 	forms: typeof enForms;
 	home: typeof enHome;
+	labels: typeof enLabels;
 	legal: typeof enLegal;
 	navigation: typeof enNavigation;
 	seo: typeof enSeo;
@@ -46,6 +49,7 @@ const catalogs: Record<Locale, Catalog> = {
 		contact: enContact,
 		forms: enForms,
 		home: enHome,
+		labels: enLabels,
 		legal: enLegal,
 		navigation: enNavigation,
 		seo: enSeo,
@@ -58,6 +62,7 @@ const catalogs: Record<Locale, Catalog> = {
 		contact: fiContact,
 		forms: fiForms,
 		home: fiHome,
+		labels: fiLabels,
 		legal: fiLegal,
 		navigation: fiNavigation,
 		seo: fiSeo,
